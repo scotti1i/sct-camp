@@ -5,6 +5,8 @@ description: Draft three-part product video scripts from approved product facts 
 
 # Product video scripts with source facts
 
+By [Scott at SCTCamp](https://sctcamp.com/en/about).
+
 Read the supplied product facts and requests. In the SCTCamp practice folder, use `fixtures/product.md` and `fixtures/requests.json`.
 
 For each request:
